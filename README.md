@@ -21,13 +21,13 @@ Job seekers don't need *more* listings. They need fewer, better ones, and a way 
 | **Zero Out** | Dismiss a job once and it never comes back |
 | **A feed that learns** | Saving, applying to, or zeroing out jobs re-ranks the feed toward what you actually want |
 | **Location and title search** | Search by city, state, or ZIP; in-person jobs stay local, remote jobs stay in the US |
-| **My Jobs tracker** | Saved, Applied, and Interviewing in one place |
+| **My Jobs pipeline** | Track every job from Saved to Applied, Interviewing, Offer, or Not selected |
 | **Work-search log** | Jobs marked Applied are logged automatically; copy or share your week for an unemployment claim |
 | **In-app feedback** | Testers send notes straight from the app |
 
-| Feed | My Jobs | Work-search log | Profile |
+| Feed | My Jobs | Work-search log | Job details |
 |---|---|---|---|
-| ![Feed](screenshots/feed.png) | ![My Jobs](screenshots/my-jobs.png) | ![Work-search log](screenshots/log.png) | ![Profile](screenshots/profile.png) |
+| ![Feed](screenshots/feed.png) | ![My Jobs](screenshots/my-jobs.png) | ![Work-search log](screenshots/log.png) | ![Job details](screenshots/job-details.png) |
 
 ## How it's built
 
