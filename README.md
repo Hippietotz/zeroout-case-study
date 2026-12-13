@@ -27,7 +27,7 @@ Job seekers don't need *more* listings. They need fewer, better ones, and a way 
 
 | Feed | My Jobs | Work-search log | Job details |
 |---|---|---|---|
-| ![Feed](screenshots/feed.png) | ![My Jobs](screenshots/my-jobs.png) | ![Work-search log](screenshots/log.png) | ![Job details](screenshots/job-details.png) |
+| ![Feed](screenshots/feed.png?v=2) | ![My Jobs](screenshots/my-jobs.png?v=2) | ![Work-search log](screenshots/log.png?v=2) | ![Job details](screenshots/job-details.png) |
 
 ## How it's built
 
